@@ -2,8 +2,8 @@ import React from "react";
 
 function Message({ message }) {
   const authUser = JSON.parse(localStorage.getItem("chatApp"));
-  // console.log(message.senderId);
-  //console.log(authUser.user.userId);
+  console.log(message.senderId);
+  console.log(authUser.user.userId);
 
   const itsMe = message.senderId === authUser.user._id;
   // const itsMe = String(message.senderId) === String(authUser.user._id);

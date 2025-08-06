@@ -1,10 +1,10 @@
 import React, { useEffect, useState } from "react";
-import useConservation from "../zustand/useConversation.js";
 import axios from "axios";
+import useConversation from "../zustand/useConversation.js";
 
 const useGetMessage = () => {
   const [loading, setLoading] = useState(false);
-  const { messages, setMessages, selectedConversation } = useConservation();
+  const { messages, setMessages, selectedConversation } = useConversation();
 
   useEffect(() => {
     const getMessages = async () => {

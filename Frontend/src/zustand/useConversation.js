@@ -1,6 +1,6 @@
 import { create } from "zustand";
 
-const useConservation = create((set) => ({
+const useConversation = create((set) => ({
   selectedConversation: null,
   setSelectedConversation: (selectedConversation) =>
     set({ selectedConversation }),
@@ -10,4 +10,4 @@ const useConservation = create((set) => ({
   },
 }));
 
-export default useConservation;
+export default useConversation;
